@@ -1,0 +1,152 @@
+{
+  "_meta": {
+    "article": "hong-kong-economy-late-2026",
+    "generated": "2026-12-01",
+    "data_cutoff": "2026-11-27",
+    "last_verified": "2026-11-30",
+    "source_version": "v1.0"
+  },
+
+  "gdp": {
+    "q3_2026_nominal": { "value": 5.2, "unit": "% YoY", "period": "Q3 2026", "type": "nominal", "source": "C&SD GDP Advance Estimates, Nov 3 2026", "table_ref": "Table 310-30001" },
+    "q2_2026_nominal": { "value": 4.2, "unit": "% YoY", "period": "Q2 2026", "type": "nominal" },
+    "q1_2026_nominal": { "value": 5.9, "unit": "% YoY", "period": "Q1 2026", "type": "nominal" },
+    "q3_2026_qoq_sa": { "value": 1.9, "unit": "% QoQ", "period": "Q3 2026", "type": "seasonally adjusted" },
+    "ytd_9m": { "value": 5.1, "unit": "% YoY", "period": "Jan–Sep 2026", "type": "nominal" },
+    "full_year_forecast": { "value": 4.8, "unit": "%", "period": "FY2026", "type": "revised forecast (from 3.5%–4.5% range)", "source": "Third Quarter Economic Report, Nov 13 2026" },
+    "exports_goods_q3": { "value": 30.3, "unit": "% YoY", "period": "Q3 2026", "type": "nominal" },
+    "exports_services_q3": { "value": 4.3, "unit": "% YoY", "period": "Q3 2026", "type": "nominal" },
+    "imports_goods_q3": { "value": 29.3, "unit": "% YoY", "period": "Q3 2026" },
+    "gov_consumption": { "value": 1.5, "unit": "% growth", "period": "Q3 2026" },
+    "external_trade_share_of_growth": { "value": 50, "unit": "% of total GDP growth", "period": "Q3 2026" }
+  },
+
+  "labour": {
+    "unemployment_rate_sa_q3": { "value": 3.9, "unit": "%", "period": "Q3 2026 (seasonally adjusted)", "type": "headline" },
+    "unemployment_rate_aug_oct_sa": { "value": 3.8, "unit": "%", "period": "Aug–Oct 2026 (seasonally adjusted)", "type": "seasonally adjusted" },
+    "unemployment_rate_q2": { "value": 3.7, "unit": "%", "period": "Q2 2026" },
+    "labour_force_q3": { "value": 3810.0, "unit": "thousand", "period": "Q3 2026" },
+    "labour_force_q1": { "value": 3792.4, "unit": "thousand", "period": "Q1 2026" },
+    "employment_q3": { "value": 3655.0, "unit": "thousand", "period": "Q3 2026" },
+    "employment_q1": { "value": 3655.7, "unit": "thousand", "period": "Q1 2026" },
+    "underemployment_q3": { "value": 2.0, "unit": "%", "period": "Q3 2026" },
+    "underemployment_q1": { "value": 1.6, "unit": "%", "period": "Q1 2026" },
+    "participation_rate_q3": { "value": 56.8, "unit": "%", "period": "Q3 2026" },
+    "participation_rate_q1": { "value": 56.4, "unit": "%", "period": "Q1 2026" },
+    "nominal_earnings_growth_q3": { "value": 3.1, "unit": "% YoY", "period": "Q3 2026", "type": "nominal", "description": "monthly employment earnings, excluding FDN helpers" },
+    "real_earnings_growth_q3": { "value": 1.4, "unit": "% YoY", "period": "Q3 2026", "type": "real", "description": "after inflation, Q3 2026" },
+    "real_earnings_growth_q2": { "value": 2.9, "unit": "% YoY", "period": "Q2 2026", "type": "real" },
+    "median_monthly_earnings_q3": { "value": 21600, "unit": "HK$", "period": "Q3 2026", "type": "nominal" },
+    "median_monthly_earnings_q1": { "value": 21000, "unit": "HK$", "period": "Q1 2026", "type": "nominal" },
+    "male_earnings_q3": { "value": 25000, "unit": "HK$", "period": "Q3 2026", "type": "nominal" },
+    "female_earnings_q3_low": { "value": 18000, "unit": "HK$", "period": "Q3 2026", "type": "nominal" },
+    "female_earnings_q3_high": { "value": 20100, "unit": "HK$", "period": "Q3 2026", "type": "nominal" },
+    "nominal_wage_index": { "value": 3.4, "unit": "% YoY", "period": "June 2026" }
+  },
+
+  "inflation": {
+    "headline_cpi_q3": { "value": 2.2, "unit": "% YoY", "period": "Oct 2026", "type": "headline", "description": "Composite CPI" },
+    "underlying_cpi_q3": { "value": 2.0, "unit": "%", "period": "Oct 2026", "type": "underlying", "description": "net of government one-off relief measures" },
+    "underlying_cpi_q2": { "value": 2.1, "unit": "%", "period": "Sep 2026" },
+    "headline_cpi_oct_mom": { "value": 0.6, "unit": "% QoQ", "period": "Oct 2026" },
+    "ytd_cpi_10m": { "value": 1.8, "unit": "% YoY", "period": "Jan–Oct 2026" },
+    "five_year_avg_cpi": { "value": 3.88, "unit": "%", "period": "2021–2025" },
+    "full_year_underlying_forecast": { "value": 1.9, "unit": "%", "period": "FY2026", "type": "revised (from 2.5%)" },
+    "full_year_headline_forecast": { "value": 2.0, "unit": "%", "period": "FY2026", "type": "revised (from 2.6%)" },
+    "food_inflation": { "value": 0.3, "unit": "%", "period": "Oct 2026" },
+    "transport_inflation": { "value": 4.5, "unit": "%", "period": "Oct 2026" },
+    "services_cpi_range": { "low": 2.0, "high": 2.3, "unit": "%", "period": "Oct 2026", "description": "approximate range for services CPI" },
+    "housing_inflation": { "type": "driver", "description": "main driver of Oct 2026 CPI alongside fuel" }
+  },
+
+  "household_income": {
+    "population_mid_2026": { "value": 7.52, "unit": "million", "growth": "0.3% YoY" },
+    "households_total": { "value": 2.80, "unit": "million", "period": "Q3 2026" },
+    "median_household_income": { "value": 30000, "unit": "HK$", "period": "Q3 2026" },
+    "median_household_income_economically_active": { "value": 40000, "unit": "HK$", "period": "Q3 2026" },
+    "cpi_a_band": { "low": 7100, "high": 29000, "unit": "HK$", "households": "~50%", "yoy_change": 2.0 },
+    "cpi_b_band": { "low": 29000, "high": 53100, "unit": "HK$", "households": "~30%", "yoy_change": 2.2 },
+    "cpi_c_band": { "low": 53100, "high": 99300, "unit": "HK$", "households": "~10%", "yoy_change": 2.3 }
+  },
+
+  "retail_tourism": {
+    "h1_retail_sales": { "value": 203, "unit": "HK$ billion", "yoy": 9.7 },
+    "full_year_retail_forecast": { "value": 412, "unit": "HK$ billion", "yoy": 8.4 },
+    "retail_h1_value_index": { "value": 6.4, "unit": "%", "type": "value index" },
+    "visitor_arrivals_10m": { "value": 45.8, "unit": "million", "yoy": 12 },
+    "visitor_spending_forecast": { "value": 238, "unit": "HK$ billion", "period": "full year" },
+    "mainland_visitors": { "value": 20, "unit": "million+", "period": "Jan–Oct 2026" },
+    "deloitte_h1_forecast": { "value": 412, "unit": "HK$ billion", "source": "Deloitte China, Sep 14 2026" }
+  },
+
+  "sectors": {
+    "financing_receipts": { "value": 29.7, "unit": "% YoY", "period": "Q3 2026" },
+    "insurance_receipts": { "value": 61.4, "unit": "% YoY", "period": "Q3 2026" },
+    "transport_courier": { "value": 16.5, "unit": "% YoY", "period": "Q3 2026" },
+    "services_sector_expansion_q1": { "value": 6.1, "unit": "% YoY", "period": "Q1 2026" },
+    "services_sector_tracking_q3": { "type": "stronger than Q1", "description": "Q1 2026 expansion tracking even stronger in Q3" }
+  },
+
+  "capital": {
+    "gross_fixed_capital_formation": { "value": 18.3, "unit": "%", "period": "Q3 2026" },
+    "construction_output": { "type": "strong", "period": "Q3 2026" },
+    "office_rent_trend": { "value": 80, "unit": "HK$/sq ft/month", "description": "typical office/warehouse space" }
+  },
+
+  "monetary_policy": {
+    "fed_funds_rate": { "low": 3.50, "high": 3.75, "unit": "%", "period": "Nov 2026" },
+    "hibor_3m": { "value": 2.8, "unit": "%", "period": "Nov 2026" },
+    "hkdc_usd_peg_low": { "value": 7.75, "unit": "HK$/USD" },
+    "hkdc_usd_peg_high": { "value": 7.85, "unit": "HK$/USD" },
+    "policy_note": "HKMA's linked exchange rate system ties HIBOR closely to US Fed; HK imports US monetary policy"
+  },
+
+  "risk_factors": {
+    "external_trade_share": { "value": 50, "unit": "% of Q3 GDP growth", "source": "C&SD Table 310-30001" },
+    "export_dependence_threshold": { "value": 30, "unit": "% of revenue", "description": "build contingency for 5–10% demand slowdown if above this" },
+    "us_china_tariffs": { "type": "escalation risk", "description": "semiconductor restrictions, supply-chain realignment" },
+    "yuan_weakness_risk": { "type": "visitor spending sensitivity", "description": "weaker yuan = lower mainland visitor spending" }
+  },
+
+  "worked_examples": {
+    "hiring": {
+      "base_salary": 25000,
+      "fully_loaded_monthly": 30000,
+      "unit": "HK$",
+      "load_factor": "MPF + insurance",
+      "wage_inflation_increment": 900,
+      "source": "C&SD Q3 2026 wage data"
+    },
+    "pricing_saas": {
+      "base_revenue": 10000,
+      "price_increase_low": 200,
+      "price_increase_high": 300,
+      "unit": "HK$/month",
+      "annual_increase_pct": { "low": 2, "high": 3 },
+      "cost_base_movement": "~2%"
+    },
+    "tourism_hotel": {
+      "rooms": 50,
+      "rate_per_night": 2000,
+      "annual_revenue": 36500000,
+      "visitor_increase_pct": 12,
+      "revenue_addition": 4400000,
+      "unit": "HK$"
+    },
+    "retail_brand": {
+      "h1_sales": 5000000,
+      "full_year_expected": 10400000,
+      "yoy_uplift_pct": 9.7,
+      "unit": "HK$"
+    }
+  },
+
+  "statutory_qualifiers": {
+    "gdp_type": "real GDP, SNA 2008 standards, advance estimates unless noted",
+    "labour_source": "General Household Survey (GHS), ~25,000 households, ~65,000 persons per quarter",
+    "cpi_source": "Monthly Retail Price Survey, four series (A, B, C, Composite)",
+    "retail_source": "C&SD Quarterly Retail Sales Survey, value basis",
+    "visitor_source": "HK Tourism Board quarterly visitor departure surveys",
+    "data_formats": "XLSX, CSV, XML via C&SD web tables; API returns JSON/CSV"
+  }
+}
