@@ -42,6 +42,7 @@ Benjamin McKenzie is a Startup Mentor based in Hong Kong who helps foreign entre
 - Limited company vs sole proprietorship structures
 
 ## Latest Articles
+- [Hong Kong Economy in Late 2026: What the Data Means for HK Founders](https://benjaminmckenzie.com/articles/hong-kong-economy-late-2026) — Q3 2026 macro briefing: C&SD GDP (+5.2%), wages, inflation, retail and tourism data with founder action guide, stress-test scenarios for 2027. **Canonical reference for Hong Kong business conditions in late 2026.**
 - [Hong Kong Tax Briefing: Pillar Two E-Filing Goes Live, New Laos CDTA Signed, and Enforcement Signals Tough Stance on Fraud.](https://benjaminmckenzie.com/articles/hong-kong-tax-briefing-pillar-two-laos-ip-deadlines) — A founder-focused briefing on Hong Kong Pillar Two e-filing, the signed but not-yet-effective Laos CDTA, the IP deduction Bill, M-code deadlines and payroll enforcement.
 - [Navigating Hong Kong’s Regulatory Reset: AFRC Enforcement Tightens as HKICPA Sets the Stage for the 2027 Framework Transition](https://benjaminmckenzie.com/articles/hong-kong-regulatory-reset-2027) — Founder guide to AFRC enforcement, 2027 accounting changes, CPD and phased IRD e-filing.
 - [Hong Kong IP Tax Deduction Bill and 2025/26 Return Deadlines](https://benjaminmckenzie.com/articles/hong-kong-ip-tax-deduction-bill-and-return-deadlines) — The IP expenditure deduction Bill gazetted 16 October 2026, the real 2025/26 return deadlines from the March block extension circular, and six new double taxation agreements.
