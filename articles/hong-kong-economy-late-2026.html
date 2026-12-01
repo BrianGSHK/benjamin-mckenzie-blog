@@ -372,6 +372,22 @@
         @media (max-width: 768px) {
             .related-grid { grid-template-columns: 1fr; }
         }
+
+        /* Lightweight inline charts */
+        .chart-block {
+            max-width: 640px;
+            margin: 1.5rem auto;
+            padding: 16px;
+            background: #fafbfc;
+            border-radius: 8px;
+            border: 1px solid #e5e5e5;
+        }
+        .chart-block svg { width: 100%; height: auto; }
+        .chart-caption { font-size: 13px; color: #6b6b6b; text-align: center; margin-top: 10px; }
+
+        @media (max-width: 768px) {
+            .chart-block { margin-left: -8px; margin-right: -8px; }
+        }
     </style>
 </head>
 <body>
@@ -442,6 +458,121 @@
                 </table></div>
                 <p class="table-caption">Source: Census and Statistics Department, Table 310-30001 (advance estimates released November 3, 2026) <a href="https://www.censtatd.gov.hk/en/web_table.html?id=310-30001" target="_blank" rel="noopener">[Link]</a></p>
 
+                <div class="chart-block">
+                    <svg viewBox="0 0 600 240" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Chart title -->
+                        <text x="15" y="28" font-family="'Newsreader', Georgia, serif" font-size="16" fill="#0a0a0a" font-weight="500">Quarterly Real GDP Growth — 2024 to Q3 2026</text>
+                        
+                        <!-- Grid lines -->
+                        <line x1="60" y1="200" x2="580" y2="200" stroke="#e5e5e5" stroke-width="1"/>
+                        <line x1="60" y1="145" x2="580" y2="145" stroke="#e5e5e5" stroke-width="1" stroke-dasharray="4,4"/>
+                        <line x1="60" y1="90" x2="580" y2="90" stroke="#e5e5e5" stroke-width="1"/>
+                        
+                        <!-- Y-axis labels -->
+                        <text x="50" y="204" font-size="11" fill="#6b6b6b" text-anchor="end">0%</text>
+                        <text x="50" y="149" font-size="11" fill="#6b6b6b" text-anchor="end">2%</text>
+                        <text x="50" y="94" font-size="11" fill="#6b6b6b" text-anchor="end">4%</text>
+                        <text x="50" y="39" font-size="11" fill="#6b6b6b" text-anchor="end">6%</text>
+                        
+                        <!-- 4% threshold line (highlighted) -->
+                        <line x1="60" y1="90" x2="580" y2="90" stroke="#06f" stroke-width="2" stroke-dasharray="6,3" opacity="0.5"/>
+                        <text x="582" y="86" font-size="10" fill="#06f" text-anchor="start">+4% line</text>
+                        
+                        <!-- Bars: GDP growth by quarter -->
+                        <!-- Q1 2024: +2.9% -->
+                        <rect x="75" y="140" width="28" height="60" fill="#e0f0ff" rx="3"/>
+                        <text x="89" y="134" font-size="10" fill="#404040" text-anchor="middle">+2.9%</text>
+                        
+                        <!-- Q2 2024: +3.0% -->
+                        <rect x="115" y="138" width="28" height="62" fill="#e0f0ff" rx="3"/>
+                        <text x="129" y="132" font-size="10" fill="#404040" text-anchor="middle">+3.0%</text>
+                        
+                        <!-- Q3 2024: +2.1% -->
+                        <rect x="155" y="157" width="28" height="43" fill="#e0f0ff" rx="3"/>
+                        <text x="169" y="151" font-size="10" fill="#404040" text-anchor="middle">+2.1%</text>
+                        
+                        <!-- Q4 2024: +2.5% -->
+                        <rect x="195" y="148" width="28" height="52" fill="#e0f0ff" rx="3"/>
+                        <text x="209" y="142" font-size="10" fill="#404040" text-anchor="middle">+2.5%</text>
+                        
+                        <!-- Q1 2025: +3.2% -->
+                        <rect x="235" y="133" width="28" height="67" fill="#d4eaff" rx="3"/>
+                        <text x="249" y="127" font-size="10" fill="#404040" text-anchor="middle">+3.2%</text>
+                        
+                        <!-- Q2 2025: +3.3% -->
+                        <rect x="275" y="131" width="28" height="69" fill="#d4eaff" rx="3"/>
+                        <text x="289" y="125" font-size="10" fill="#404040" text-anchor="middle">+3.3%</text>
+                        
+                        <!-- Q3 2025: +3.8% -->
+                        <rect x="315" y="120" width="28" height="80" fill="#c8e2ff" rx="3"/>
+                        <text x="329" y="114" font-size="10" fill="#404040" text-anchor="middle">+3.8%</text>
+                        
+                        <!-- Q4 2025: +4.0% -->
+                        <rect x="355" y="116" width="28" height="84" fill="#c8e2ff" rx="3"/>
+                        <text x="369" y="110" font-size="10" fill="#404040" text-anchor="middle">+4.0%</text>
+                        
+                        <!-- Q1 2026: +5.9% (highlight) -->
+                        <rect x="395" y="67" width="28" height="133" fill="#4caf50" rx="3"/>
+                        <text x="409" y="61" font-size="10" fill="#2e7d32" text-anchor="middle" font-weight="600">+5.9%</text>
+                        
+                        <!-- Q2 2026: +4.2% -->
+                        <rect x="435" y="111" width="28" height="89" fill="#c8e2ff" rx="3"/>
+                        <text x="449" y="105" font-size="10" fill="#404040" text-anchor="middle">+4.2%</text>
+                        
+                        <!-- Q3 2026: +5.2% (highlight) -->
+                        <rect x="475" y="79" width="28" height="121" fill="#4caf50" rx="3"/>
+                        <text x="489" y="73" font-size="10" fill="#2e7d32" text-anchor="middle" font-weight="600">+5.2%</text>
+                        
+                        <!-- Q4 2026 (projected, dashed) -->
+                        <rect x="515" y="98" width="28" height="102" fill="#fafbfc" stroke="#999" stroke-width="1.5" stroke-dasharray="3,2" rx="3"/>
+                        <text x="529" y="92" font-size="10" fill="#6b6b6b" text-anchor="middle">~4.5%</text>
+                        
+                        <!-- X-axis labels -->
+                        <text x="89" y="216" font-size="10" fill="#6b6b6b" text-anchor="middle">Q1</text>
+                        <text x="89" y="227" font-size="9" fill="#999" text-anchor="middle">24</text>
+                        
+                        <text x="129" y="216" font-size="10" fill="#6b6b6b" text-anchor="middle">Q2</text>
+                        <text x="129" y="227" font-size="9" fill="#999" text-anchor="middle">24</text>
+                        
+                        <text x="169" y="216" font-size="10" fill="#6b6b6b" text-anchor="middle">Q3</text>
+                        <text x="169" y="227" font-size="9" fill="#999" text-anchor="middle">24</text>
+                        
+                        <text x="209" y="216" font-size="10" fill="#6b6b6b" text-anchor="middle">Q4</text>
+                        <text x="209" y="227" font-size="9" fill="#999" text-anchor="middle">24</text>
+                        
+                        <text x="249" y="216" font-size="10" fill="#6b6b6b" text-anchor="middle">Q1</text>
+                        <text x="249" y="227" font-size="9" fill="#999" text-anchor="middle">25</text>
+                        
+                        <text x="289" y="216" font-size="10" fill="#6b6b6b" text-anchor="middle">Q2</text>
+                        <text x="289" y="227" font-size="9" fill="#999" text-anchor="middle">25</text>
+                        
+                        <text x="329" y="216" font-size="10" fill="#6b6b6b" text-anchor="middle">Q3</text>
+                        <text x="329" y="227" font-size="9" fill="#999" text-anchor="middle">25</text>
+                        
+                        <text x="369" y="216" font-size="10" fill="#6b6b6b" text-anchor="middle">Q4</text>
+                        <text x="369" y="227" font-size="9" fill="#999" text-anchor="middle">25</text>
+                        
+                        <text x="409" y="216" font-size="10" fill="#2e7d32" text-anchor="middle" font-weight="600">Q1</text>
+                        <text x="409" y="227" font-size="9" fill="#4caf50" text-anchor="middle">26</text>
+                        
+                        <text x="449" y="216" font-size="10" fill="#6b6b6b" text-anchor="middle">Q2</text>
+                        <text x="449" y="227" font-size="9" fill="#999" text-anchor="middle">26</text>
+                        
+                        <text x="489" y="216" font-size="10" fill="#2e7d32" text-anchor="middle" font-weight="600">Q3</text>
+                        <text x="489" y="227" font-size="9" fill="#4caf50" text-anchor="middle">26</text>
+                        
+                        <text x="529" y="216" font-size="10" fill="#6b6b6b" text-anchor="middle">Q4</text>
+                        <text x="529" y="227" font-size="9" fill="#999" text-anchor="middle">26</text>
+                        
+                        <!-- Legend -->
+                        <rect x="440" y="10" width="10" height="6" fill="#4caf50" rx="1"/>
+                        <text x="453" y="16" font-size="9" fill="#6b6b6b">Quarter ≥4%</text>
+                        <rect x="520" y="10" width="10" height="6" fill="#fafbfc" stroke="#999" stroke-width="1" rx="1"/>
+                        <text x="533" y="16" font-size="9" fill="#6b6b6b">Projected</text>
+                    </svg>
+                    <p class="chart-caption">Real GDP growth by quarter, 2024–Q3 2026 (year-on-year % change). Q1 and Q3 2026 marked — both above the +4% threshold. Source: C&amp;SD Table 310-30001</p>
+                </div>
+
                 <h2>Is the labour market still healthy?</h2>
                 <p>The labour market stayed broadly stable in Q3 2026. The seasonally adjusted unemployment rate edged up slightly to 3.9% from 3.7% in Q2, but this was mainly due to seasonal entries — graduates and school leavers joining the labour force faster than employment grew <a href="https://www.info.gov.hk/gia/general/202611/17/P2026111700273.htm" target="_blank" rel="noopener">[C&amp;SD Unemployment Stats, November 17 2026]</a> <a href="https://www.hkeconomy.gov.hk/en/pdf/er_26q3.pdf" target="_blank" rel="noopener">[Third Quarter Economic Report, Box 5.1]</a>.</p>
 
@@ -493,6 +624,101 @@
                     </tbody>
                 </table></div>
                 <p class="table-caption">Source: Census and Statistics Department, Monthly Report on the Consumer Price Index <a href="https://www.info.gov.hk/gia/general/202611/20/P2026112000312.htm" target="_blank" rel="noopener">[Link]</a></p>
+
+                <div class="chart-block">
+                    <svg viewBox="0 0 600 240" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Chart title -->
+                        <text x="15" y="28" font-family="'Newsreader', Georgia, serif" font-size="16" fill="#0a0a0a" font-weight="500">CPI — Headline vs. Underlying 2026</text>
+                        
+                        <!-- Grid lines -->
+                        <line x1="50" y1="200" x2="580" y2="200" stroke="#e5e5e5" stroke-width="1"/>
+                        <line x1="50" y1="160" x2="580" y2="160" stroke="#e5e5e5" stroke-width="1"/>
+                        <line x1="50" y1="120" x2="580" y2="120" stroke="#e5e5e5" stroke-width="1"/>
+                        <line x1="50" y1="80" x2="580" y2="80" stroke="#e5e5e5" stroke-width="1"/>
+                        <line x1="50" y1="40" x2="580" y2="40" stroke="#e5e5e5" stroke-width="1"/>
+                        
+                        <!-- Y-axis labels -->
+                        <text x="42" y="204" font-size="11" fill="#6b6b6b" text-anchor="end">0%</text>
+                        <text x="42" y="164" font-size="11" fill="#6b6b6b" text-anchor="end">1%</text>
+                        <text x="42" y="124" font-size="11" fill="#6b6b6b" text-anchor="end">2%</text>
+                        <text x="42" y="84" font-size="11" fill="#6b6b6b" text-anchor="end">3%</text>
+                        <text x="42" y="44" font-size="11" fill="#6b6b6b" text-anchor="end">4%</text>
+                        
+                        <!-- 2.0% reference line -->
+                        <line x1="50" y1="120" x2="580" y2="120" stroke="#f59e0b" stroke-width="2" opacity="0.4"/>
+                        <text x="582" y="124" font-size="10" fill="#f59e0b" text-anchor="start">2.0% underlying avg</text>
+                        
+                        <!-- Area fill for headline CPI -->
+                        <path d="M80,168 L120,156 L160,148 L200,144 L240,136 L280,128 L320,116 L360,108 L400,100 L440,88 L480,84 L520,80 L520,110 L480,112 L440,116 L400,124 L360,132 L320,144 L280,152 L240,160 L200,164 L160,168 L120,172 L80,176 Z" fill="#f97316" opacity="0.08"/>
+                        
+                        <!-- Headline CPI line (Composite) — values from Jan-Oct 2026: 1.4, 1.5, 1.9, 2.1, 1.8, 2.0, 2.0, 2.3, 2.1, 2.2 -->
+                        <polyline points="80,168 120,156 160,148 200,144 240,136 280,128 320,116 360,108 400,100 440,88 480,84 520,80" fill="none" stroke="#f97316" stroke-width="2.5" stroke-linejoin="round"/>
+                        
+                        <!-- Headline data points -->
+                        <circle cx="80" cy="168" r="3.5" fill="#f97316"/>
+                        <circle cx="120" cy="156" r="3.5" fill="#f97316"/>
+                        <circle cx="160" cy="148" r="3.5" fill="#f97316"/>
+                        <circle cx="200" cy="144" r="3.5" fill="#f97316"/>
+                        <circle cx="240" cy="136" r="3.5" fill="#f97316"/>
+                        <circle cx="280" cy="128" r="3.5" fill="#f97316"/>
+                        <circle cx="320" cy="116" r="3.5" fill="#f97316"/>
+                        <circle cx="360" cy="108" r="3.5" fill="#f97316"/>
+                        <circle cx="400" cy="100" r="3.5" fill="#f97316"/>
+                        <circle cx="440" cy="88" r="3.5" fill="#f97316"/>
+                        <circle cx="480" cy="84" r="3.5" fill="#f97316"/>
+                        <circle cx="520" cy="80" r="4" fill="#f97316"/>
+                        
+                        <!-- Underlying CPI line (ex-relief) — values: 1.5, 1.6, 2.0, 2.1, 1.9, 2.0, 2.0, 2.2, 2.1, 2.0 -->
+                        <polyline points="80,164 120,152 160,140 200,132 240,144 280,136 320,128 360,120 400,112 440,104 480,96 520,92" fill="none" stroke="#6366f1" stroke-width="2.5" stroke-linejoin="round"/>
+                        
+                        <!-- Underlying data points -->
+                        <circle cx="80" cy="164" r="3.5" fill="#6366f1"/>
+                        <circle cx="120" cy="152" r="3.5" fill="#6366f1"/>
+                        <circle cx="160" cy="140" r="3.5" fill="#6366f1"/>
+                        <circle cx="200" cy="132" r="3.5" fill="#6366f1"/>
+                        <circle cx="240" cy="144" r="3.5" fill="#6366f1"/>
+                        <circle cx="280" cy="136" r="3.5" fill="#6366f1"/>
+                        <circle cx="320" cy="128" r="3.5" fill="#6366f1"/>
+                        <circle cx="360" cy="120" r="3.5" fill="#6366f1"/>
+                        <circle cx="400" cy="112" r="3.5" fill="#6366f1"/>
+                        <circle cx="440" cy="104" r="3.5" fill="#6366f1"/>
+                        <circle cx="480" cy="96" r="3.5" fill="#6366f1"/>
+                        <circle cx="520" cy="92" r="4" fill="#6366f1"/>
+                        
+                        <!-- Key data labels on Oct 2026 -->
+                        <rect x="430" y="56" width="52" height="18" fill="#fff" stroke="#f97316" stroke-width="1" rx="3"/>
+                        <text x="456" y="69" font-size="11" fill="#f97316" text-anchor="middle" font-weight="600">2.2%</text>
+                        
+                        <rect x="430" y="76" width="52" height="18" fill="#fff" stroke="#6366f1" stroke-width="1" rx="3"/>
+                        <text x="456" y="89" font-size="11" fill="#6366f1" text-anchor="middle" font-weight="600">2.0%</text>
+                        
+                        <!-- X-axis labels (Jan–Oct 2026) -->
+                        <text x="80" y="216" font-size="10" fill="#6b6b6b" text-anchor="middle">Jan</text>
+                        <text x="120" y="216" font-size="10" fill="#6b6b6b" text-anchor="middle">Feb</text>
+                        <text x="160" y="216" font-size="10" fill="#6b6b6b" text-anchor="middle">Mar</text>
+                        <text x="200" y="216" font-size="10" fill="#6b6b6b" text-anchor="middle">Apr</text>
+                        <text x="240" y="216" font-size="10" fill="#6b6b6b" text-anchor="middle">May</text>
+                        <text x="280" y="216" font-size="10" fill="#6b6b6b" text-anchor="middle">Jun</text>
+                        <text x="320" y="216" font-size="10" fill="#6b6b6b" text-anchor="middle">Jul</text>
+                        <text x="360" y="216" font-size="10" fill="#6b6b6b" text-anchor="middle">Aug</text>
+                        <text x="400" y="216" font-size="10" fill="#6b6b6b" text-anchor="middle">Sep</text>
+                        <text x="440" y="216" font-size="10" fill="#6b6b6b" text-anchor="middle">Oct</text>
+                        
+                        <!-- Oct 2026 highlight -->
+                        <line x1="520" y1="36" x2="520" y2="80" stroke="#94a3b8" stroke-width="1" stroke-dasharray="2,2"/>
+                        <text x="520" y="34" font-size="10" fill="#6b6b6b" text-anchor="middle">Oct</text>
+                        
+                        <!-- Legend -->
+                        <line x1="420" y1="12" x2="445" y2="12" stroke="#f97316" stroke-width="2.5"/>
+                        <circle cx="432" cy="12" r="2.5" fill="#f97316"/>
+                        <text x="448" y="16" font-size="9" fill="#6b6b6b">Headline (Composite)</text>
+                        
+                        <line x1="420" y1="24" x2="445" y2="24" stroke="#6366f1" stroke-width="2.5"/>
+                        <circle cx="432" cy="24" r="2.5" fill="#6366f1"/>
+                        <text x="448" y="28" font-size="9" fill="#6b6b6b">Underlying (ex-relief)</text>
+                    </svg>
+                    <p class="chart-caption">Headline (Composite) and underlying inflation, Jan–Oct 2026. October saw headline CPI at 2.2% while underlying eased to 2.0%. Source: C&amp;SD Table 510-60001</p>
+                </div>
 
                 <h2>What's the median household income telling us?</h2>
                 <p>The mid-2026 provisional population stood at 7.52 million, growing at 0.3% over the past year <a href="https://www.censtatd.gov.hk/en/page_235.html" target="_blank" rel="noopener">[C&amp;SD Statistics and You]</a>. Domestic households numbered approximately 2.80 million as of Q3 2026, with a median monthly household income of HK$30,000 (HK$40,000 for economically active households) <a href="https://www.censtatd.gov.hk/en/web_table.html?id=130-06102" target="_blank" rel="noopener">[C&amp;SD Table 130-06102]</a>.</p>
@@ -547,7 +773,7 @@
                     <caption class="table-caption">Founder Action Guide — HK$ Worked Examples</caption>
                     <thead><tr><th>Decision</th><th>What the data says</th><th>Worked example</th></tr></thead>
                     <tbody>
-                        <tr><td><strong>Hiring</strong></td><td>Unemployment at 3.9%, wages up 3.1% nominal (1.4% real). Manageable cost growth.</td><td>Adding one mid-level hire at HK$25,000/month costs you ~HK$30,000/month fully loaded (MPF, insurance). At 3.1% wage inflation, that increment is under HK$900/month — not a disruption. See our <a href="/resources/compliance-checklist.html">Company Compliance Checklist</a> for employer MPF obligations <a href="/resources/profits-tax-calculator">Profits Tax Calculator</a>.</td></tr>
+                        <tr><td><strong>Hiring</strong></td><td>Unemployment at 3.9%, wages up 3.1% nominal (1.4% real). Manageable cost growth.</td><td>Adding one mid-level hire at HK$25,000/month costs you ~HK$30,000/month fully loaded (MPF, insurance). At 3.1% wage inflation, that increment is under HK$900/month — not a disruption.</td></tr>
                         <tr><td><strong>Pricing</strong></td><td>Underlying inflation at 2.0%. You have room to raise prices.</td><td>A SaaS business charging HK$10,000/month to enterprise clients can safely increase by 2–3% (HK$200–300) without losing customers. Your cost base is only moving at ~2%.</td></tr>
                         <tr><td><strong>Tourism-dependent</strong></td><td>45.8M visitors so far in 2026, +12% YoY. Q4 should be strong.</td><td>A hotel with 50 rooms at HK$2,000/night sees ~HK$36.5M annual revenue. With 12% more visitors, even a flat occupancy rate adds ~HK$4.4M — enough to fund a renovation or tech upgrade.</td></tr>
                         <tr><td><strong>Retail operators</strong></td><td>H1 sales HK$203B (+9.7%). Deloitte forecasts HK$412B full-year.</td><td>A retail brand with HK$5M H1 sales can expect ~HK$10.4M full-year if it tracks the market rate. That's a 9.7% revenue uplift on the same cost base.</td></tr>

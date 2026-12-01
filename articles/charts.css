@@ -1,0 +1,21 @@
+/* Lightweight chart styles — scoped to .chart-block */
+.chart-block {
+    max-width: 640px;
+    margin: 2rem auto;
+    padding: 1.25rem;
+    background: var(--card);
+    border-radius: 8px;
+    border: 1px solid var(--border);
+}
+
+.chart-block svg {
+    width: 100%;
+    height: auto;
+}
+
+.chart-block .chart-caption {
+    font-size: 13px;
+    color: var(--muted-foreground);
+    text-align: center;
+    margin-top: 0.75rem;
+}
