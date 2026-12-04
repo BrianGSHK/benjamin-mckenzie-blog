@@ -31,9 +31,65 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Newsreader:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 
     <script>
-        window.onload = function() {
-            window.location.href = "mailto:info@benjaminmckenzie.com?subject=Company%20Formation%20Enquiry";
-        };
+        // Contact form handler — sends mailto: with fallback to UI
+        document.addEventListener('DOMContentLoaded', function() {
+            var form = document.getElementById('contact-form');
+            var status = document.getElementById('form-status');
+
+            // Clear redirect so the page loads normally
+            if (window.location.href.indexOf('mailto') === -1) {
+                var timer = setTimeout(function() {
+                    if (status && !status.textContent) {
+                        status.textContent = '';
+                    }
+                }, 3000);
+            }
+
+            if (form) {
+                form.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    var name = document.getElementById('contact-name').value;
+                    var email = document.getElementById('contact-email').value;
+                    var residency = document.getElementById('contact-residency').value;
+                    var need = document.getElementById('contact-need').value;
+                    var business = document.getElementById('contact-business').value;
+                    var timeline = document.getElementById('contact-timeline').value;
+
+                    var subject = encodeURIComponent(need.replace('-', ' ').replace(/^./, function(c) { return c.toUpperCase(); }) + ' Enquiry');
+                    var body = encodeURIComponent(
+                        'Name: ' + name + '%0A' +
+                        'Email: ' + email + '%0A' +
+                        (residency ? 'Residency/Nationality: ' + residency + '%0A' : '') +
+                        (business ? 'Business Model: ' + business + '%0A' : '') +
+                        (timeline ? 'Target Timeline: ' + timeline + '%0A' : '') +
+                        '---%0APlease contact me to discuss.'
+                    );
+
+                    // GA4 analytics event hook — TODO(human): verify gtag() is available
+                    if (typeof gtag === 'function') {
+                        gtag('event', 'contact_form_submit', {
+                            'event_category': 'engagement',
+                            'event_label': need,
+                            'value': 1
+                        });
+                    }
+
+                    // Open mailto with all fields
+                    window.location.href = 'mailto:info@benjaminmckenzie.com?' + 
+                        'subject=' + subject + 
+                        '&body=' + body;
+
+                    // Show confirmation
+                    status.textContent = 'Opening your email app...';
+                    status.className = 'form-status success';
+                    
+                    setTimeout(function() {
+                        status.textContent = '';
+                    }, 4000);
+                });
+            }
+        });
     </script>
 
     <style>
@@ -171,6 +227,69 @@
             color: var(--gray-700);
             text-decoration: none;
         }
+        .form-group {
+            margin-bottom: 16px;
+            text-align: left;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--gray-700);
+            margin-bottom: 6px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px 14px;
+            border: 1px solid var(--gray-300);
+            border-radius: 6px;
+            font-family: 'Inter', sans-serif;
+            font-size: 15px;
+            color: var(--gray-900);
+            background: var(--white);
+            transition: border-color 0.15s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent);
+            box-shadow: 0 0 0 3px rgba(0,102,255,0.1);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 60px;
+        }
+
+        .required {
+            color: #d32f2f;
+        }
+
+        .form-status {
+            margin-top: 12px;
+            font-size: 14px;
+            color: var(--gray-500);
+            min-height: 20px;
+        }
+
+        .form-status.success {
+            color: #2e7d32;
+        }
+
+        .contact-form {
+            max-width: 400px;
+            margin: 0 auto 24px;
+        }
+
+        .form-submit {
+            width: 100%;
+        }
     </style>
 <script type="application/ld+json">
 {
@@ -253,11 +372,56 @@
         </div>
 
         <h1>Contact Benjamin</h1>
-        <p>Opening your email app to send a message to info@benjaminmckenzie.com</p>
+        <p>Send an enquiry about company formation, corporate banking, tax compliance or general business setup in Hong Kong.</p>
 
-        <a href="mailto:info@benjaminmckenzie.com?subject=Company%20Formation%20Enquiry" class="email-btn">Open Email App</a>
+        <form id="contact-form" class="contact-form" action="#" method="POST" aria-label="Contact form">
+            <div class="form-group">
+                <label for="contact-name">Full Name <span class="required">*</span></label>
+                <input type="text" id="contact-name" name="name" required placeholder="Your full name" aria-required="true">
+            </div>
 
-        <p class="fallback">If your email app didn't open, <a href="mailto:info@benjaminmckenzie.com?subject=Company%20Formation%20Enquiry">click here</a></p>
+            <div class="form-group">
+                <label for="contact-email">Email Address <span class="required">*</span></label>
+                <input type="email" id="contact-email" name="email" required placeholder="you@example.com" aria-required="true">
+            </div>
+
+            <div class="form-group">
+                <label for="contact-residency">Founder Residency / Nationality</label>
+                <input type="text" id="contact-residency" name="residency" placeholder="e.g., Mainland China, Singapore, UK">
+            </div>
+
+            <div class="form-group">
+                <label for="contact-need">Primary Need <span class="required">*</span></label>
+                <select id="contact-need" name="primary_need" required aria-required="true">
+                    <option value="">Select one...</option>
+                    <option value="company-formation">Company Formation</option>
+                    <option value="corporate-banking">Corporate Banking</option>
+                    <option value="tax-compliance">Tax &amp; Compliance</option>
+                    <option value="general-inquiry">General Inquiry</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="contact-business">Business Model Summary</label>
+                <textarea id="contact-business" name="business_model" rows="3" placeholder="Brief description of your business activities..."></textarea>
+            </div>
+
+            <div class="form-group">
+                <label for="contact-timeline">Target Timeline</label>
+                <select id="contact-timeline" name="target_timeline">
+                    <option value="">Select one...</option>
+                    <option value="immediate">Immediate (within 2 weeks)</option>
+                    <option value="this-month">This month</option>
+                    <option value="quarter">Within the quarter</option>
+                    <option value="flexible">Flexible</option>
+                </select>
+            </div>
+
+            <button type="submit" class="email-btn form-submit">Send Enquiry</button>
+            <div id="form-status" class="form-status" aria-live="polite"></div>
+        </form>
+
+        <p class="fallback">Or email directly: <a href="mailto:info@benjaminmckenzie.com?subject=Company%20Formation%20Enquiry">info@benjaminmckenzie.com</a></p>
 
         <!-- shared-footer-v1 -->
 <footer class="footer" role="contentinfo"><div class="footer-inner"><div class="footer-left">© 2026 <a href="/">Benjamin McKenzie</a> · Startup Mentor</div><nav aria-label="Footer navigation"><div class="footer-links"><a href="/articles/">Articles</a><a href="/biography">Biography</a><a href="/faq">FAQ</a><a href="/press-media">Press &amp; Media</a><a href="/about">About</a><a href="/privacy">Privacy</a><a href="/terms">Terms</a><a href="mailto:info@benjaminmckenzie.com">Contact</a></div></nav></div></footer>
