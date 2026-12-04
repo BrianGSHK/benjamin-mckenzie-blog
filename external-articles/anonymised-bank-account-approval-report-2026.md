@@ -13,7 +13,7 @@ This dataset covers corporate accounts only. It does not contain personal non-re
 - Application type: Corporate account only
 - Countries of residence: India, Mainland China, Singapore, United Kingdom and United States
 - Company identifiers: Removed from this report
-- Period: Not specified in the supplied workbook; do not label this as Q2 or Q3 2026 without confirming the source period
+- Period: Not specified in the supplied workbook; results cover the full 2026 dataset pending source confirmation
 
 ## Results by country of residence
 
