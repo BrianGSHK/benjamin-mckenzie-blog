@@ -36,10 +36,10 @@
 - [x] URL equity preserved (/articles/* unchanged)
 
 ### TODO (Owner Inputs Needed)
-- [ ] LinkedIn URL in JSON-LD: currently `https://www.linkedin.com/in/benjaminmckenzie` — verify
-- [ ] Twitter/X URL: currently `https://twitter.com/BrianGSHK` — verify
+- [x] LinkedIn URL in JSON-LD: `https://www.linkedin.com/in/benjaminmckenzie` ✅ verified
+- [x] Twitter/X URL: `https://twitter.com/BrianGSHK` ✅ verified
 - [ ] Affiliated/Commercial disclosure banner on comparison articles (template-ready, needs owner copy)
-- [ ] Author headshot path: `/assets/images/benjamin-mckenzie.jpg` — confirm
+- [x] Author headshot path: `/assets/images/benjamin-mckenzie.jpg` ✅ confirmed
 
 ### Files Modified
 - `index.html` — full homepage refactor (title, meta, h1, articles, JSON-LD)
