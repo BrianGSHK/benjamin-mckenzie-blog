@@ -29,6 +29,22 @@
 - [x] Author box reference in articles (headshot, bio, sameAs links)
 - [x] WebApplication JSON-LD added to resources.html (free BusinessApplication tools)
 
+### Phase 6: Post-Audit Report Fixes (Dec 2026)
+Follow-up repairs driven by Google Search Console, Ahrefs, and site-crawl reports:
+- [x] GSC 404 `/resources/profits-tax-calculator` → noindex redirect stub + homepage link fix (PR #10)
+- [x] GSC "Incorrect value type" → fixed invalid homepage JSON-LD (PR #11)
+- [x] Ahrefs broken internal 404s → repaired hrefs (PR #12)
+- [x] CARF article: dead `govhk.gov.hk` → `gov.hk`, removed fictional IEA source (PR #13)
+- [x] Removed noindex redirect stub from sitemap (47 → 46 URLs) (PR #14)
+- [x] Redirect stubs for `/guides/tcsp-licensing` & `/articles/hong-kong-bank-account-foreigner` (PR #15)
+- [x] External links hitting 3xx → repointed to final destinations (PR #16)
+- [x] Added Article schema to 3 resource pages (PR #17)
+- [x] Added internal links to 3 orphan pages (PR #18)
+- [x] Removed AI artifacts: `[Link]` anchors, TCPS typo, draft prompt-leaks (PR #19)
+- [x] Unified Article `author` to pure `@id` reference (removed mismatched sameAs) (PR #20)
+- [x] Repaired 7 dead IRD/CR deep-links + hkma citation from pages crawl (PR #21)
+- Note: 403/400 and some 404 crawl flags are bot-block false positives (verified 200 via browser UA) — left unchanged.
+
 ### GitHub PR Checklist
 - [x] Branch: `feat/seo-audit-fixes` (off `main`)
 - [x] All changes committed cleanly
