@@ -43,6 +43,7 @@ Follow-up repairs driven by Google Search Console, Ahrefs, and site-crawl report
 - [x] Removed AI artifacts: `[Link]` anchors, TCPS typo, draft prompt-leaks (PR #19)
 - [x] Unified Article `author` to pure `@id` reference (removed mismatched sameAs) (PR #20)
 - [x] Repaired 7 dead IRD/CR deep-links + hkma citation from pages crawl (PR #21)
+- [x] Added datePublished/dateModified to Article schema on 3 resource pages — real git dates, no fabrication (PR #22)
 - Note: 403/400 and some 404 crawl flags are bot-block false positives (verified 200 via browser UA) — left unchanged.
 
 ### GitHub PR Checklist
