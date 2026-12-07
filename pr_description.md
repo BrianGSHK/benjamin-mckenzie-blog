@@ -47,6 +47,7 @@ Follow-up repairs driven by Google Search Console, Ahrefs, and site-crawl report
 - [x] Removed fake LinkedIn profile (linkedin.com/in/benjaminmckenzie) from JSON-LD sameAs, visible links, FAQ text, llms.txt — owner confirmed not the real profile (PR #23)
 - [x] Shortened 13 over-length meta descriptions to ≤158 chars (Ahrefs meta-description report) — condensed existing text only, JSON-LD/OG synced (PR #24)
 - [x] Aligned 4 Twitter/X handles (x.com + twitter.com/benjaminmckenzie) with canonical twitter.com/BrianGSHK (PR #24)
+- [x] Added Article schema with machine-readable dates to /biography (real git dates; ProfilePage+Person kept) — other 3 flagged pages already fixed in PR #22, report was stale (PR #25)
 - Note: 403/400 and some 404 crawl flags are bot-block false positives (verified 200 via browser UA) — left unchanged.
 
 ### GitHub PR Checklist
