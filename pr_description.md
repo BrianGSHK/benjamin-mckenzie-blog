@@ -53,7 +53,7 @@ Follow-up repairs driven by Google Search Console, Ahrefs, and site-crawl report
 - [x] URL equity preserved (/articles/* unchanged)
 
 ### TODO (Owner Inputs Needed)
-- [ ] LinkedIn URL in JSON-LD: currently `https://www.linkedin.com/in/benjaminmckenzie` — verify
+- [x] LinkedIn URL removed site-wide — confirmed not the real profile (Dec 7)
 - [ ] Twitter/X URL: currently `https://twitter.com/BrianGSHK` — verify
 - [ ] Affiliated/Commercial disclosure banner on comparison articles (template-ready, needs owner copy)
 - [ ] Author headshot path: `/assets/images/benjamin-mckenzie.jpg` — confirm
