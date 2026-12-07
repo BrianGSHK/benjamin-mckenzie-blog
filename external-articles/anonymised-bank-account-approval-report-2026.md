@@ -13,7 +13,7 @@ This dataset covers corporate accounts only. It does not contain personal non-re
 - Application type: Corporate account only
 - Countries of residence: India, Mainland China, Singapore, United Kingdom and United States
 - Company identifiers: Removed from this report
-- Period: Not specified in the supplied workbook; do not label this as Q2 or Q3 2026 without confirming the source period
+- Period: Not specified in the supplied workbook.
 
 ## Results by country of residence
 
@@ -50,24 +50,10 @@ The reported median column is the median of the company-level median fields. A t
 - Processing time may depend on business model, ownership, source of funds, document quality, transaction profile, sector and bank policy.
 - The report is an anonymised descriptive analysis, not a promise of approval or a banking recommendation.
 
-## Recommended article title after period confirmation
-
-**Average Hong Kong Bank Account Approval Times for Non-Residents: [Confirmed Period] Anonymised Corporate Data**
-
 ## Suggested website disclaimer
 
 > This report summarises anonymised aggregate data supplied for analysis. It is not a survey of all Hong Kong banks, does not predict an individual application outcome, and should not be read as legal, compliance, tax or banking advice. Requirements and processing times vary by applicant and institution.
 
-## Internal links to add when published
-
-- [How to Open a Hong Kong Bank Account as a Foreigner](https://benjaminmckenzie.com/articles/how-to-open-hong-kong-bank-account-foreigner)
-- [How to Register a Hong Kong Company in 2026](https://benjaminmckenzie.com/articles/hong-kong-company-registration-2026)
-- [Founder Tools](https://benjaminmckenzie.com/resources#banking-comparison)
-
-## Not supported by this workbook
-
-Do not publish a personal non-resident approval table, a Q2/Q3 trend comparison, or a Hong Kong foreign-founder Series A success-rate report based on this file. Those claims require separate underlying records with the relevant fields and reporting period.
-
 ---
 
-Prepared from the supplied `Data.xlsx` workbook. Company names and row-level identifiers are intentionally excluded from this publication draft.
+Prepared from the supplied workbook. Company names and row-level identifiers are excluded.
