@@ -50,6 +50,7 @@ Follow-up repairs driven by Google Search Console, Ahrefs, and site-crawl report
 - [x] Added Article schema with machine-readable dates to /biography (real git dates; ProfilePage+Person kept) — other 3 flagged pages already fixed in PR #22, report was stale (PR #25)
 - [x] Completed homepage Organization schema (description/email/address/sameAs/contactPoint — verifiable content only) + fixed only dead-domain logo URL repo-wide (benjamin-mckenzie.com → benjaminmckenzie.com) (PR #26)
 - [x] Corrected legislation.gov.uk citation path (schedule → schedules, canonical as-made provision URL — verified 200 + contains PE convention text) (PR #27)
+- [x] Added OG article:published_time/modified_time tags to the 7 Article pages missing them (values mirrored from existing JSON-LD dates) — covers the second machine-readable date source the audit tool accepts (PR #28)
 - Note: 403/400 and some 404 crawl flags are bot-block false positives (verified 200 via browser UA) — left unchanged.
 
 ### GitHub PR Checklist
