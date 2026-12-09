@@ -2,6 +2,10 @@
 
 User-agent: *
 Allow: /
+Disallow: /pr_body.md
+Disallow: /pr_description.md
+Disallow: /_includes/
+Disallow: /_layouts/
 
 # Search bots for ChatGPT
 User-agent: OAI-SearchBot
