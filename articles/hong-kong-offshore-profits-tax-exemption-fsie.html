@@ -158,7 +158,25 @@
         .sources li, .related-grid li { padding: 6px 0; }
         .sources a, .related-grid a { color: var(--accent); text-decoration: none; }
         .sources a:hover, .related-grid a:hover { text-decoration: underline; }
-    </style>
+
+/* STACKED TABLES ON MOBILE - every <td> carries a data-label with its column name */
+@media (max-width: 720px) {
+  table, tbody, tr, td { display: block; width: 100%; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  tr { border-bottom: 1px solid #e5e5e5; padding: 10px 0; }
+  td { border: none; padding: 4px 0; }
+  td::before {
+    content: attr(data-label) ":";
+    display: block;
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #666;
+    margin-bottom: 2px;
+  }
+}
+</style>
 </head>
 <body>
 

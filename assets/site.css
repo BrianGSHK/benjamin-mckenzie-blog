@@ -24,13 +24,17 @@ body{margin:0;color:var(--site-ink);font-family:Inter,Arial,sans-serif;line-heig
 
 .tool-explanation{margin:48px 0 0;padding:28px 0;border-top:1px solid var(--site-line)}.tool-explanation h2{margin:0 0 14px}.tool-explanation h3{font:600 20px/1.3 Georgia,serif;margin:24px 0 6px}.tool-explanation p{max-width:760px}.tool-faq{margin-top:18px}.tools-grid{margin-top:24px}.tools-grid .card{display:flex;flex-direction:column;min-height:220px;text-decoration:none}.tools-grid .card h3{margin:14px 0 8px}.tools-grid .card p{margin:0;color:var(--site-muted,#666)}.tools-grid .tag{align-self:flex-start}.tools-grid .card-link{margin-top:auto;padding-top:20px;color:var(--site-ink,#171717);font-weight:700}.tools-grid .card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(23,23,23,.08)}@media(max-width:640px){.tools-grid{grid-template-columns:1fr}.tools-grid .card{min-height:0}}
 
-/* STACKED TABLES ON MOBILE - every <td> carries a data-label with its column name */
+/* STACKED TABLES ON MOBILE - every <td> carries a data-label with its column name
+   The rule is NOT scoped to .article-body: tables appear in .table-wrap,
+   .guide-section, .bio-quick-facts, .reading-roadmap and .wrap as well, and a
+   scoped selector left 20 tables unstackable on mobile (measured in-browser,
+   390px viewport). Scope to the table itself instead. */
 @media (max-width: 720px) {
-  .article-body table, .article-body tbody, .article-body tr, .article-body td { display: block; width: 100%; }
-  .article-body thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-  .article-body tr { border-bottom: 1px solid var(--site-line, #e5e5e5); padding: 10px 0; }
-  .article-body td { border: none; padding: 4px 0; }
-  .article-body td::before {
+  table, tbody, tr, td { display: block; width: 100%; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  tr { border-bottom: 1px solid var(--site-line, #e5e5e5); padding: 10px 0; }
+  td { border: none; padding: 4px 0; }
+  td::before {
     content: attr(data-label) ":";
     display: block;
     font-weight: 600;

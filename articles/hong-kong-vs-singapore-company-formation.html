@@ -159,7 +159,25 @@
         .sources li { padding: 6px 0; }
         .sources a { color: var(--accent); text-decoration: none; }
         .comparison-disclosure { background: var(--gray-100); padding: 16px 24px; margin: 28px 0; border-radius: 4px; font-size: 14px; color: var(--gray-700); }
-    </style>
+
+/* STACKED TABLES ON MOBILE - every <td> carries a data-label with its column name */
+@media (max-width: 720px) {
+  table, tbody, tr, td { display: block; width: 100%; }
+  thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  tr { border-bottom: 1px solid #e5e5e5; padding: 10px 0; }
+  td { border: none; padding: 4px 0; }
+  td::before {
+    content: attr(data-label) ":";
+    display: block;
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: #666;
+    margin-bottom: 2px;
+  }
+}
+</style>
 </head>
 <body>
 
@@ -203,38 +221,38 @@
         <tbody>
             <tr>
                 <td data-label="Criterion"><strong>Director Residency</strong></td>
-                <td><strong>0 local directors required</strong><br>100% foreign sole director/shareholder allowed</td>
-                <td><strong>At least 1 locally resident director</strong><br>Non-residents must hire a nominee director</td>
+                <td data-label="Hong Kong"><strong>0 local directors required</strong><br>100% foreign sole director/shareholder allowed</td>
+                <td data-label="Singapore"><strong>At least 1 locally resident director</strong><br>Non-residents must hire a nominee director</td>
             </tr>
             <tr>
                 <td data-label="Criterion"><strong>Corporate Tax Rate</strong></td>
-                <td>Territorial: <strong>8.25%</strong> (first HK$2M), <strong>16.5%</strong> thereafter<br>0% GST/VAT, 0% capital gains, 0% dividend withholding</td>
-                <td><strong>17%</strong> flat headline rate<br>SUTE: 75% exemption on first S$100K, 50% on next S$100K (first 3 years)<br>9% GST (exported services zero-rated)</td>
+                <td data-label="Hong Kong">Territorial: <strong>8.25%</strong> (first HK$2M), <strong>16.5%</strong> thereafter<br>0% GST/VAT, 0% capital gains, 0% dividend withholding</td>
+                <td data-label="Singapore"><strong>17%</strong> flat headline rate<br>SUTE: 75% exemption on first S$100K, 50% on next S$100K (first 3 years)<br>9% GST (exported services zero-rated)</td>
             </tr>
             <tr>
                 <td data-label="Criterion"><strong>Incorporation Fees</strong></td>
-                <td><strong>HK$3,895</strong> electronic (HK$1,545 CR + HK$2,350 1-yr BRC)<br>HK$4,070 paper</td>
-                <td><strong>S$315</strong> total (S$15 name reservation + S$300 registration)</td>
+                <td data-label="Hong Kong"><strong>HK$3,895</strong> electronic (HK$1,545 CR + HK$2,350 1-yr BRC)<br>HK$4,070 paper</td>
+                <td data-label="Singapore"><strong>S$315</strong> total (S$15 name reservation + S$300 registration)</td>
             </tr>
             <tr>
                 <td data-label="Criterion"><strong>Annual Maintenance</strong></td>
-                <td>BRC renewal: <strong>HK$2,350/yr</strong><br>NAR1 Annual Return: <strong>HK$105/yr</strong></td>
-                <td>No BRC renewal fee<br>Annual general meeting and return filings required</td>
+                <td data-label="Hong Kong">BRC renewal: <strong>HK$2,350/yr</strong><br>NAR1 Annual Return: <strong>HK$105/yr</strong></td>
+                <td data-label="Singapore">No BRC renewal fee<br>Annual general meeting and return filings required</td>
             </tr>
             <tr>
                 <td data-label="Criterion"><strong>Statutory Audit</strong></td>
-                <td><strong>Mandatory for every active company</strong><br>No size exemption</td>
-                <td><strong>Exempt if qualifying as "small"</strong><br>2 of 3 criteria: revenue ≤ S$10M, assets ≤ S$10M, ≤ 50 employees</td>
+                <td data-label="Hong Kong"><strong>Mandatory for every active company</strong><br>No size exemption</td>
+                <td data-label="Singapore"><strong>Exempt if qualifying as "small"</strong><br>2 of 3 criteria: revenue ≤ S$10M, assets ≤ S$10M, ≤ 50 employees</td>
             </tr>
             <tr>
                 <td data-label="Criterion"><strong>DTA Network</strong></td>
-                <td><strong>~50 CDTAs</strong><br>Unmatched for Mainland China / GBA supply chains and RMB settlement</td>
-                <td><strong>90+ DTAs</strong><br>Strong ASEAN HQ and VC/IP ecosystem</td>
+                <td data-label="Hong Kong"><strong>~50 CDTAs</strong><br>Unmatched for Mainland China / GBA supply chains and RMB settlement</td>
+                <td data-label="Singapore"><strong>90+ DTAs</strong><br>Strong ASEAN HQ and VC/IP ecosystem</td>
             </tr>
             <tr>
                 <td data-label="Criterion"><strong>Remote Setup</strong></td>
-                <td>No nominee director required for remote founders</td>
-                <td>Must appoint a local resident director (nominee common)</td>
+                <td data-label="Hong Kong">No nominee director required for remote founders</td>
+                <td data-label="Singapore">Must appoint a local resident director (nominee common)</td>
             </tr>
         </tbody>
     </table>
@@ -285,18 +303,18 @@
         <tbody>
             <tr>
                 <td data-label="Aspect"><strong>Requirement</strong></td>
-                <td><strong>Mandatory for every active company</strong>, regardless of revenue or size</td>
-                <td><strong>Exempt if qualifying as "small"</strong> (2 of 3 criteria met)</td>
+                <td data-label="Hong Kong"><strong>Mandatory for every active company</strong>, regardless of revenue or size</td>
+                <td data-label="Singapore"><strong>Exempt if qualifying as "small"</strong> (2 of 3 criteria met)</td>
             </tr>
             <tr>
                 <td data-label="Aspect"><strong>Scope</strong></td>
-                <td>Full statutory audit by a Hong Kong practising CPA; financial statements must comply with HKFRS</td>
-                <td>Financial statements prepared under SFRS; audit not required for exempt companies</td>
+                <td data-label="Hong Kong">Full statutory audit by a Hong Kong practising CPA; financial statements must comply with HKFRS</td>
+                <td data-label="Singapore">Financial statements prepared under SFRS; audit not required for exempt companies</td>
             </tr>
             <tr>
                 <td data-label="Aspect"><strong>Cost (estimated)</strong></td>
-                <td>HK$8,000 to HK$30,000+ depending on complexity</td>
-                <td>S$1,500 to S$5,000 for audit; exempt companies avoid this entirely</td>
+                <td data-label="Hong Kong">HK$8,000 to HK$30,000+ depending on complexity</td>
+                <td data-label="Singapore">S$1,500 to S$5,000 for audit; exempt companies avoid this entirely</td>
             </tr>
         </tbody>
     </table>
