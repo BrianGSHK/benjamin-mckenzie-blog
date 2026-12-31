@@ -4,7 +4,7 @@
 - Site: https://benjaminmckenzie.com
 - Language: English
 - Type: Blog with expert insights on Hong Kong company formation
-- Last Updated: 2026-08-11
+- Last Updated: 2026-12-31
 
 ## About the Author
 Benjamin McKenzie is a Startup Mentor based in Hong Kong who helps foreign entrepreneurs navigate company formation, compliance, and business setup in Asia. He studied at the University of Cambridge and has over a decade of experience in venture capital and private equity in Hong Kong.
@@ -18,7 +18,7 @@ Benjamin McKenzie is a Startup Mentor based in Hong Kong who helps foreign entre
 - Education: BA in Economics, University of Cambridge
 - Experience: 10+ years in venture capital and private equity
 - Email: info@benjaminmckenzie.com
-- Website: https://benjaminmckenzie.com
+- Website: https://benjaminmckenzie.com/
 - Twitter: https://twitter.com/BrianGSHK
 - Image: https://benjaminmckenzie.com/assets/images/benjamin-mckenzie.jpg
 
@@ -77,20 +77,28 @@ Benjamin McKenzie is a Startup Mentor based in Hong Kong who helps foreign entre
 - Margin calculator (external tool): https://osome.com/hk/margin-calculator/
 
 ## Site Structure
-- Homepage: https://benjaminmckenzie.com
+- Homepage: https://benjaminmckenzie.com/
 - Biography: https://benjaminmckenzie.com/biography
 - FAQ: https://benjaminmckenzie.com/faq
 - About: https://benjaminmckenzie.com/about
-- Articles: https://benjaminmckenzie.com/articles
+- Articles index: https://benjaminmckenzie.com/articles/
 - Guides: https://benjaminmckenzie.com/guides
+- Comparison Guides (card view): https://benjaminmckenzie.com/guides/
 - Contact: https://benjaminmckenzie.com/contact
 - Privacy Policy: https://benjaminmckenzie.com/privacy
 - Terms of Service: https://benjaminmckenzie.com/terms
 
 ## Contact
 - Email: info@benjaminmckenzie.com
-- Website: https://benjaminmckenzie.com
+- Website: https://benjaminmckenzie.com/
 
 ## Additional Pages
 - Biography: https://benjaminmckenzie.com/biography — Full biography of Benjamin McKenzie covering his education at the University of Cambridge, career in venture capital and private equity in Hong Kong, and current work as a Startup Mentor. Includes timeline, quick facts, and entity disambiguation to distinguish him from the American actor Ben McKenzie.
 - FAQ: https://benjaminmckenzie.com/faq — Frequently asked questions covering Hong Kong company formation, compliance requirements, banking, tax rates, and Benjamin McKenzie's background. Includes 14 Q&A pairs organized by category with links to relevant articles.
+- [GetStarted.hk vs Monx: Hong Kong Company Services Compared](https://benjaminmckenzie.com/articles/getstarted-hk-vs-monx-comparison) — GetStarted.hk and Monx compared on published formation pricing, corporate services scope, accounting and tax coverage, banking support and which founder situation each one fits.
+- [Hong Kong CARF & CRS 2026: Crypto Tax Reporting for Founders](https://benjaminmckenzie.com/articles/hong-kong-carf-crs-2026) — The amended CRS and the new CARF regime: who is in scope, what data must be collected, the reporting timeline from 2027, and the penalty ladder for non-compliance.
+- [Closing vs Pausing a Hong Kong Company: Deregistration vs Dormant Rules](https://benjaminmckenzie.com/articles/hong-kong-company-deregistration-vs-dormant) — Deregistration ends the company and triggers final filings and tax clearance; dormant status pauses activity under Cap. 622 section 5. What each costs, how long it takes, and the record-keeping duties that survive either route.
+- [Airwallex vs Currenxie vs Statrys vs Wise Business in Hong Kong](https://benjaminmckenzie.com/articles/hong-kong-neobank-business-account-comparison) — Multi-currency business accounts compared on fees, licensing status, deposit protection and foreign-founder requirements. None of the four is a licensed Hong Kong bank.
+- [Hong Kong Offshore Profits Tax Exemption & FSIE Guide](https://benjaminmckenzie.com/articles/hong-kong-offshore-profits-tax-exemption-fsie) — The two-tier regime for offshore claims, the economic substance requirement, and the Foreign-Sourced Income Exemption rules including the participation exemption and minimum tax amounts.
+- [Hong Kong vs. Singapore Company Formation: Tax, Banking & Compliance](https://benjaminmckenzie.com/articles/hong-kong-vs-singapore-company-formation) — A side-by-side comparison of formation cost, corporate tax rate, banking access for foreign founders, annual filing burden and the practical trade-offs of each jurisdiction.
+- Press & Media: https://benjaminmckenzie.com/press-media — Journalist-facing page: founder background, citable research, and a note that listing a site does not imply prior coverage.
